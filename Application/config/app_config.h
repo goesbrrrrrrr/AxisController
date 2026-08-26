@@ -1,0 +1,20 @@
+#pragma once
+
+#define NRFX_GPIOTE_ENABLED 1
+#define NRFX_PPI_ENABLED 1
+
+#define NRFX_PWM_ENABLED 1
+#define NRFX_PWM0_ENABLED 1
+#define NRFX_PWM1_ENABLED 1
+
+#define NRFX_PWM3_ENABLED 1 //Todo debug only
+
+#define NRFX_SAADC_ENABLED 1
+
+#define NRFX_SPIM_ENABLED 1
+#define NRFX_SPIM1_ENABLED 1
+
+#define NRFX_TIMER1_ENABLED 1
+
+#define NRFX_TWIM_ENABLED 1
+#define NRFX_TWIM0_ENABLED 1
